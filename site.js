@@ -112,8 +112,8 @@
     document.body.append(z);
     const zi = z.querySelector('img');
     const shut = () => { z.classList.remove('open'); document.body.style.overflow = ''; };
-    document.querySelectorAll('.slide img').forEach(i => i.addEventListener('click', () => {
-      zi.src = i.src.replace('-sm.jpg', '.jpg'); zi.alt = i.alt;  // full-size file
+    document.querySelectorAll('.slide img, img.zoomable').forEach(i => i.addEventListener('click', () => {
+      zi.src = i.dataset.full || i.src.replace('-sm.jpg', '.jpg'); zi.alt = i.alt;  // full-size file
       z.classList.add('open'); document.body.style.overflow = 'hidden';
     }));
     z.addEventListener('click', shut);

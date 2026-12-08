@@ -169,3 +169,42 @@ figcaption b{display:block;font:300 14px/1.3 var(--sans);letter-spacing:.02em;co
 /* photo credit under the 16mm still */
 .about .credit{display:block;margin:8px 0 0 max(3vw,18px);font-size:10.5px;letter-spacing:.03em;color:#8c8c8c;text-align:left}
 @media (max-width:699px){.about .credit{margin-left:max(4vw,18px)}}
+
+/* scenography list */
+.scen{max-width:1200px;margin:0 auto;padding:30px max(4vw,18px) 110px}
+.scen h1{font:200 30px/1.15 var(--sans);letter-spacing:.01em;margin:0 0 34px}
+.sc-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center;padding:22px 0;border-top:1px solid var(--line);color:var(--ink)}
+.sc-row:last-of-type{border-bottom:1px solid var(--line)}
+a.sc-row:hover{color:var(--ink)}
+a.sc-row:hover .sc-pic img{opacity:.75}
+.sc-pic img{width:100%;height:auto;display:block;transition:opacity .25s}
+.sc-nopic{padding:16px 0}
+.sc-nopic .sc-pic{display:none}
+.sc-nopic{grid-template-columns:minmax(0,1fr)}
+.sc-txt h2{font:300 19px/1.25 var(--sans);letter-spacing:.02em;margin:0 0 6px}
+.sc-txt p,.sc-head p{margin:0;font-size:13.5px;font-weight:300;color:var(--ink)}
+.sc-dir{color:#8c8c8c!important}
+.sc-others{margin-top:70px}
+.sc-others h2{font:300 18px/1.3 var(--sans);letter-spacing:.02em;margin:0 0 22px}
+.sc-other{margin:0 0 34px}
+.sc-strip{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.sc-strip::-webkit-scrollbar{display:none}
+.sc-strip img{height:170px;width:auto;flex:none;cursor:zoom-in;display:block}
+.sc-other figcaption{display:block;text-align:left;margin-top:10px;font-size:12.5px;color:var(--ink)}
+/* project page */
+.proj .sc-back{font-size:13px;color:#8c8c8c}
+.proj .sc-back:hover{color:var(--ink)}
+.sc-head{margin:26px 0 34px}
+.sc-head h1{margin:0 0 8px}
+.sc-pics{display:grid;gap:clamp(24px,4vw,48px)}
+.sc-pics img{width:100%;height:auto;display:block;cursor:zoom-in}
+@media (max-width:699px){
+  .sc-row{grid-template-columns:minmax(0,1fr);gap:12px}
+  .scen h1{font-size:26px;margin-bottom:22px}
+  .sc-strip img{height:120px}
+}
+.sc-watch{margin-top:14px!important}
+.sc-watch a{border-bottom:1px solid #ffffff80;padding-bottom:1px}
+.sc-watch a:hover{border-color:var(--hover)}
+.sc-video{position:relative;aspect-ratio:16/9;margin:0 0 clamp(24px,4vw,48px);background:#0d0d0d}
+.sc-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
